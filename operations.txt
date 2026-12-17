@@ -1,0 +1,80 @@
+PID: 8720 | Balance before: 7844 | WithDraw | Status: 1 | Balance now: 7473 | Operation amount: 371
+PID: 8720 | Balance before: 7473 | WithDraw | Status: 1 | Balance now: 6908 | Operation amount: 565
+PID: 8720 | Balance before: 6908 | Top Up | Status: 1 | Balance now: 7972 | Operation amount: 1064
+PID: 8720 | Balance before: 7972 | Top Up | Status: 1 | Balance now: 9033 | Operation amount: 1061
+PID: 8720 | Balance before: 9033 | WithDraw | Status: 1 | Balance now: 8000 | Operation amount: 1033
+PID: 23520 | Balance before: 8000 | WithDraw | Status: 1 | Balance now: 7482 | Operation amount: 518
+PID: 8720 | Balance before: 7482 | Top Up | Status: 1 | Balance now: 7720 | Operation amount: 238
+PID: 23520 | Balance before: 7720 | Top Up | Status: 1 | Balance now: 8543 | Operation amount: 823
+PID: 8720 | Balance before: 8543 | WithDraw | Status: 1 | Balance now: 7704 | Operation amount: 839
+PID: 23520 | Balance before: 7704 | Top Up | Status: 1 | Balance now: 8776 | Operation amount: 1072
+PID: 8720 | Balance before: 8776 | Top Up | Status: 1 | Balance now: 9469 | Operation amount: 693
+PID: 23520 | Balance before: 9469 | WithDraw | Status: 1 | Balance now: 9016 | Operation amount: 453
+PID: 8720 | Balance before: 9016 | Top Up | Status: 1 | Balance now: 9402 | Operation amount: 386
+PID: 24304 | Balance before: 9402 | WithDraw | Status: 1 | Balance now: 8315 | Operation amount: 1087
+PID: 23520 | Balance before: 8315 | Top Up | Status: 1 | Balance now: 8528 | Operation amount: 213
+PID: 8720 | Balance before: 8528 | Top Up | Status: 1 | Balance now: 9107 | Operation amount: 579
+PID: 23520 | Balance before: 9107 | WithDraw | Status: 1 | Balance now: 8866 | Operation amount: 241
+PID: 24304 | Balance before: 8866 | WithDraw | Status: 1 | Balance now: 7959 | Operation amount: 907
+PID: 8720 | Balance before: 7959 | WithDraw | Status: 1 | Balance now: 7589 | Operation amount: 370
+PID: 24304 | Balance before: 7589 | Top Up | Status: 1 | Balance now: 8575 | Operation amount: 986
+PID: 23520 | Balance before: 8575 | WithDraw | Status: 1 | Balance now: 7730 | Operation amount: 845
+PID: 8720 | Balance before: 7730 | WithDraw | Status: 1 | Balance now: 6954 | Operation amount: 776
+PID: 24304 | Balance before: 6954 | Top Up | Status: 1 | Balance now: 7849 | Operation amount: 895
+PID: 23520 | Balance before: 7849 | WithDraw | Status: 1 | Balance now: 7005 | Operation amount: 844
+PID: 24304 | Balance before: 7005 | Top Up | Status: 1 | Balance now: 7837 | Operation amount: 832
+PID: 8720 | Balance before: 7837 | WithDraw | Status: 1 | Balance now: 7572 | Operation amount: 265
+PID: 23520 | Balance before: 7572 | WithDraw | Status: 1 | Balance now: 7383 | Operation amount: 189
+PID: 8720 | Balance before: 7383 | WithDraw | Status: 1 | Balance now: 6774 | Operation amount: 609
+PID: 24304 | Balance before: 6774 | WithDraw | Status: 1 | Balance now: 6579 | Operation amount: 195
+PID: 23520 | Balance before: 6579 | Top Up | Status: 1 | Balance now: 7321 | Operation amount: 742
+PID: 8720 | Balance before: 7321 | Top Up | Status: 1 | Balance now: 7664 | Operation amount: 343
+PID: 24304 | Balance before: 7664 | WithDraw | Status: 1 | Balance now: 6911 | Operation amount: 753
+PID: 8720 | Balance before: 6911 | Top Up | Status: 1 | Balance now: 7873 | Operation amount: 962
+PID: 23520 | Balance before: 7873 | WithDraw | Status: 1 | Balance now: 6869 | Operation amount: 1004
+PID: 24304 | Balance before: 6869 | Top Up | Status: 1 | Balance now: 7093 | Operation amount: 224
+PID: 23520 | Balance before: 7093 | Top Up | Status: 1 | Balance now: 7568 | Operation amount: 475
+PID: 24304 | Balance before: 7568 | WithDraw | Status: 1 | Balance now: 6787 | Operation amount: 781
+PID: 8720 | Balance before: 6787 | Top Up | Status: 1 | Balance now: 7782 | Operation amount: 995
+PID: 23520 | Balance before: 7782 | WithDraw | Status: 1 | Balance now: 6772 | Operation amount: 1010
+PID: 24304 | Balance before: 6772 | WithDraw | Status: 1 | Balance now: 6390 | Operation amount: 382
+PID: 8720 | Balance before: 6390 | WithDraw | Status: 1 | Balance now: 5511 | Operation amount: 879
+PID: 24304 | Balance before: 5511 | Top Up | Status: 1 | Balance now: 6372 | Operation amount: 861
+PID: 23520 | Balance before: 6372 | Top Up | Status: 1 | Balance now: 7374 | Operation amount: 1002
+PID: 24304 | Balance before: 7374 | Top Up | Status: 1 | Balance now: 7916 | Operation amount: 542
+PID: 23520 | Balance before: 7916 | WithDraw | Status: 1 | Balance now: 7174 | Operation amount: 742
+PID: 8720 | Balance before: 7174 | Top Up | Status: 1 | Balance now: 7864 | Operation amount: 690
+PID: 8720 | Balance before: 7864 | WithDraw | Status: 1 | Balance now: 6902 | Operation amount: 962
+PID: 24304 | Balance before: 6902 | Top Up | Status: 1 | Balance now: 7046 | Operation amount: 144
+PID: 23520 | Balance before: 7046 | Top Up | Status: 1 | Balance now: 7427 | Operation amount: 381
+PID: 23520 | Balance before: 7427 | WithDraw | Status: 1 | Balance now: 7150 | Operation amount: 277
+PID: 8720 | Balance before: 7150 | WithDraw | Status: 1 | Balance now: 6779 | Operation amount: 371
+PID: 24304 | Balance before: 6779 | WithDraw | Status: 1 | Balance now: 5814 | Operation amount: 965
+PID: 23520 | Balance before: 5814 | Top Up | Status: 1 | Balance now: 6763 | Operation amount: 949
+PID: 8720 | Balance before: 6763 | WithDraw | Status: 1 | Balance now: 6198 | Operation amount: 565
+PID: 23520 | Balance before: 6198 | WithDraw | Status: 1 | Balance now: 5966 | Operation amount: 232
+PID: 24304 | Balance before: 5966 | WithDraw | Status: 1 | Balance now: 5220 | Operation amount: 746
+PID: 8720 | Balance before: 5220 | Top Up | Status: 1 | Balance now: 6284 | Operation amount: 1064
+PID: 23520 | Balance before: 6284 | Top Up | Status: 1 | Balance now: 7107 | Operation amount: 823
+PID: 24304 | Balance before: 7107 | Top Up | Status: 1 | Balance now: 7915 | Operation amount: 808
+PID: 8720 | Balance before: 7915 | Top Up | Status: 1 | Balance now: 8976 | Operation amount: 1061
+PID: 24304 | Balance before: 8976 | WithDraw | Status: 1 | Balance now: 8417 | Operation amount: 559
+PID: 8720 | Balance before: 8417 | WithDraw | Status: 1 | Balance now: 7384 | Operation amount: 1033
+PID: 24304 | Balance before: 7384 | WithDraw | Status: 1 | Balance now: 6929 | Operation amount: 455
+PID: 24304 | Balance before: 6929 | Top Up | Status: 1 | Balance now: 7804 | Operation amount: 875
+PID: 8720 | Balance before: 7804 | Top Up | Status: 1 | Balance now: 8042 | Operation amount: 238
+PID: 8720 | Balance before: 8042 | WithDraw | Status: 1 | Balance now: 7203 | Operation amount: 839
+PID: 24304 | Balance before: 7203 | Top Up | Status: 1 | Balance now: 8175 | Operation amount: 972
+PID: 8720 | Balance before: 8175 | Top Up | Status: 1 | Balance now: 8868 | Operation amount: 693
+PID: 8720 | Balance before: 8868 | Top Up | Status: 1 | Balance now: 9254 | Operation amount: 386
+PID: 8720 | Balance before: 9254 | Top Up | Status: 1 | Balance now: 9833 | Operation amount: 579
+PID: 8720 | Balance before: 9833 | WithDraw | Status: 1 | Balance now: 9463 | Operation amount: 370
+PID: 8720 | Balance before: 9463 | WithDraw | Status: 1 | Balance now: 8687 | Operation amount: 776
+PID: 8720 | Balance before: 8687 | WithDraw | Status: 1 | Balance now: 8422 | Operation amount: 265
+PID: 8720 | Balance before: 8422 | WithDraw | Status: 1 | Balance now: 7813 | Operation amount: 609
+PID: 8720 | Balance before: 7813 | Top Up | Status: 1 | Balance now: 8156 | Operation amount: 343
+PID: 8720 | Balance before: 8156 | Top Up | Status: 1 | Balance now: 9118 | Operation amount: 962
+PID: 8720 | Balance before: 9118 | Top Up | Status: 1 | Balance now: 10113 | Operation amount: 995
+PID: 8720 | Balance before: 10113 | WithDraw | Status: 1 | Balance now: 9234 | Operation amount: 879
+PID: 8720 | Balance before: 9234 | Top Up | Status: 1 | Balance now: 9924 | Operation amount: 690
+PID: 8720 | Balance before: 9924 | WithDraw | Status: 1 | Balance now: 8962 | Operation amount: 962
